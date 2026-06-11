@@ -1,13 +1,13 @@
-# 🛍️ The E-Com Store — Full-Stack E-Commerce Application
+#  The E-Com Store — Full-Stack E-Commerce Application
 
-🔗 **Live Demo:** https://the-ecom-store-by-vani.vercel.app/  
-📦 **Repository:** (add GitHub repo link here)
+ **Live Demo:** https://the-ecom-store-by-vani.vercel.app/  
+ **Repository:** (add GitHub repo link here)
 
 A production-ready full-stack e-commerce web application designed and built with real-world engineering practices. This project demonstrates end-to-end development skills including frontend architecture, backend APIs, state management, deployment, and user-focused UI/UX.
 
 ---
 
-## 🚀 Overview
+##  Overview
 
 **The E-Com Store** is a modern shopping platform that allows users to browse products, manage carts, and experience a smooth, responsive e-commerce flow. The application is built to reflect how scalable applications are structured in real production environments.
 
